@@ -1149,7 +1149,7 @@ function spaceSheet(){const L=spaceOptions();U.sopt=L;
 // Legacy = on his CURRENT team for at least 3 contracts (rookie deal + 2 more). Curated from contract histories; only applies while he's still on that team.
 const LEGACY={"Travis Kelce":"Chiefs","Patrick Mahomes":"Chiefs","Chris Jones":"Chiefs","Cameron Jordan":"Saints","Alvin Kamara":"Saints","Cameron Heyward":"Steelers","T.J. Watt":"Steelers","George Kittle":"49ers","Harrison Smith":"Vikings","Dallas Goedert":"Eagles","Lane Johnson":"Eagles","Grover Stewart":"Colts","Josh Allen":"Bills","Mark Andrews":"Ravens","Ronnie Stanley":"Ravens","Lavonte David":"Buccaneers"};
 // Real-world moves after the free-agent data was pulled. Players listed here are off the market. thru = last season of the new deal.
-const REALTX={"Jessie Bates III":{tm:"Jaguars",thru:2029,note:"Signed a 3-year, $66M extension with Jacksonville on Dec 5, 2026 (AP, NFL Network)"},"Ja'Quan McMillian":{tm:"Broncos",thru:2030,note:"Signed a 4-year extension with Denver on Dec 4, 2026 (ESPN transactions)"}};//REALTX-END
+const REALTX={"Jessie Bates III":{"tm":"Jaguars","thru":2029,"note":"Signed a 3-year, $66M extension with Jacksonville on Dec 5, 2026 (AP, NFL Network)"},"Ja'Quan McMillian":{"tm":"Broncos","thru":2030,"note":"Signed a 4-year extension with Denver on Dec 4, 2026 (ESPN transactions)"}};//REALTX-END
 const REALTX_ASOF="Dec 5, 2026";
 const rtx=x=>{const r=x&&REALTX[x.n];return r&&r.tm===x.tm&&(S.year||2027)<=r.thru?r:null};
 // Form adjustment from Chargers beat coverage, Sept-Nov 2026 (SI Charger Report and Athlon stock reports, Bolt Beat, NBC/Rotoworld). Added to the Madden 27 rating in game.
